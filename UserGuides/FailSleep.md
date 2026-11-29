@@ -1,5 +1,4 @@
-# Known Issues
-
+# Intelskylake Prob with kernel 7.1
 ## Incorrect sleep behaviour on Intel Skylake laptop
 
 # Perbaikan Suspend/Hibernate di BlankOn 26.0 (Reboot Saat Bangun)
