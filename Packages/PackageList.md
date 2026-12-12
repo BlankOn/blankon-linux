@@ -75,3 +75,46 @@ irgsh-cli package --dist sinambung --package https://github.com/blankon/tilingsh
 ```
 irgsh-cli package --dist sinambung --package https://github.com/blankon/no-overview.git --package-branch main --ignore-checks
 ```
+
+## warsi
+
+```
+irgsh-cli package --source https://github.com/BlankOn/bazaar --source-branch main --package https://github.com/blankon-packages/bazaar --package-branch master --skip-local-build --dist sinambung --ignore-checks
+```
+
+## blankonlabs
+
+Daemon and main app,
+```
+irgsh-cli package --source https://github.com/BlankOn/blankon-labs --source-branch main --package https://github.com/blankon-packages/blankonlabs.git --package-branch main --skip-local-build --dist sinambung --ignore-checks
+```
+
+Node agent,
+```
+irgsh-cli package --source https://github.com/BlankOn/blankon-labs --source-branch main --package https://github.com/blankon-packages/blankonlabs-agent.git --package-branch main --skip-local-build --dist sinambung --ignore-checks
+```
+
+## blankon-edge-monitoring
+
+Online version,
+```
+irgsh-cli package --package https://github.com/herpiko/blankon-edge-monitoring.git --package-branch main --skip-local-build --dist sinambung --ignore-checks
+```
+
+Offline version,
+```
+irgsh-cli package --package https://github.com/herpiko/blankon-edge-monitoring.git --package-branch offline --skip-local-build --dist sinambung --ignore-checks
+```
+
+## hunspell-su
+
+```
+irgsh-cli package --package https://github.com/herpiko/Libre-Office-Sunda-Tools.git --package-branch hunspell-su --skip-local-build --dist sinambung --ignore-checks
+```
+
+## hunspell-jv
+
+```
+irgsh-cli package --package https://github.com/atriwidada/spell-check-basa-jawa-libreoffice.git --package-branch hunspell-jv --skip-local-build --dist sinambung --ignore-checks
+```
+
