@@ -131,6 +131,10 @@ Mention all QA team,
   - Kota: Semarang
     
 ---
+## Artwork & Design
+- Puja Raditya <pujaradity4@gmail.com> (Radit)
+  - Telegram: Radit14
+
 
 Mention them all in Telegram,
 
