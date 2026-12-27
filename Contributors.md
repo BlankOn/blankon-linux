@@ -135,7 +135,7 @@ Mention all QA team,
 Mention them all in Telegram,
 
 ```
-@harsxv @fdzak01 @herpiko @luckymp @raffifu @mraskaa @atqamz @ArthurKanaya @al1r4d @setooo @Sistiandy @TreeFPV @esteween @akmalofmachida @SENDYYeah @marceldes @myamiruloh @ydhstraw @tanshaella @yuza_y @restuhaqza @fasyalearns @ilhamfauzan @febnug
+@harsxv @fdzak01 @herpiko @luckymp @raffifu @mraskaa @atqamz @ArthurKanaya @al1r4d @setooo @Sistiandy @TreeFPV @esteween @akmalofmachida @SENDYYeah @marceldes @myamiruloh @ydhstraw @tanshaella @yuza_y @restuhaqza @fasyalearns @ilhamfauzan @febnug @jimedrand
 ```
 
 Batch recipients for email message,
