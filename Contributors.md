@@ -35,9 +35,9 @@
   - Kunci Publik GPG: `536131E774B834A0E9A94341ADAFFEA5A9CBBAB8`
   - Kunci Publik SSH: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAz07e4ZUjccU91kym0/PvlNRi6EVyfKCuaT4m+pu1uj Adekabang`
   - Kota: Jakarta
-- James Ed Randson <jimedrand@waifu.club> (Jim (jimedrand/jimed-rand))
+- James Ed Randson <jimedrand@opensuse.org> (Jim (jimedrand/jimed-rand))
   - Telegram: jimedrand
-  - Kunci Publik GPG: `03A3BD39420E0C31A66D14AF2739C90C9349BDF1`
+  - Kunci Publik GPG: `1549D55A30A01CFADC8931494C3AB06425E7A550`
   - Kunci Publik SSH: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIK4sKivtDEFynsVK8DuKtAibU143ZQ6RBh3Ap1Xf+qkR jimedrand@archie`
   - Kota: Kabupaten Bandung
 - Febriyanto Nugroho <febriyantonugroho51@gmail.com> (Febri)
@@ -141,5 +141,5 @@ Mention them all in Telegram,
 Batch recipients for email message,
 
 ```
-harsxv@gmail.com, dzakwan.corp@gmail.com, herpiko@gmail.com, luckymahendra080503@gmail.com, raffifu@protonmail.com, hey@raska.id, atqamz@gmail.com, fathur.fathur7@gmail.com, mandexx@wearehackerone.com,  asafrudin@blankon.id, stwn@blankon.id, sistiandy@blankon.id, levay@blankon.id, chairulakmal@protonmail.com, sendzation@gmail.com, marcelioadivio.work@gmail.com, amiruloh65@gmail.com, yudhistira.wardhana@gmail.com, shaella.tan@gmail.com, dirgayuza123@gmail.com, restu@linux.com, kamalfasya01@gmail.com, mail@ilhamfauzan.com, febriyantonugroho51@gmail.com
+harsxv@gmail.com, dzakwan.corp@gmail.com, herpiko@gmail.com, luckymahendra080503@gmail.com, raffifu@protonmail.com, hey@raska.id, atqamz@gmail.com, fathur.fathur7@gmail.com, mandexx@wearehackerone.com,  asafrudin@blankon.id, stwn@blankon.id, sistiandy@blankon.id, levay@blankon.id, chairulakmal@protonmail.com, sendzation@gmail.com, marcelioadivio.work@gmail.com, amiruloh65@gmail.com, yudhistira.wardhana@gmail.com, shaella.tan@gmail.com, dirgayuza123@gmail.com, restu@linux.com, kamalfasya01@gmail.com, mail@ilhamfauzan.com, febriyantonugroho51@gmail.com, jimedrand@opensuse.org
 ```
