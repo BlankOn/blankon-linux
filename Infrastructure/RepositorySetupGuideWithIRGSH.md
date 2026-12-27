@@ -20,7 +20,7 @@ The keyring will be derived from a GPG private key. This private key will be the
 
 Currently, the private key is stored on the repository server. Some maintainers should also keep a secure backup of this key so that they can rebuild the repository in the event of a disaster.
 
-Please refer to this documentation on how to generate one: https://blankonlinux.id/en/wiki/infrastructure/keyring
+Please refer to this documentation on how to generate one: https://github.com/BlankOn/blankon-linux/blob/main/Infrastructure/Keyring.md
 
 ### 3. Setup the IRGSH with keyring
 
