@@ -18,7 +18,7 @@ desktop-base hold
 ### 2. Take a snapshot first as backup
 
 ```
-cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPG_HOME=/var/lib/irgsh/gnupg reprepro gensnapshot verbeek 20260219-1255
+cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro gensnapshot verbeek 20260219-1255
 ```
 The snapshot is located in `www/dists/verbeek//snapshots/`
 
@@ -33,7 +33,7 @@ cd /var/lib/irgsh/repo/verbeek && sudo irgsh-repo -c /etc/irgsh/config.yaml sync
 
 Try to rollback,
 ```
-cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPG_HOME=/var/lib/irgsh/gnupg reprepro restore verbeek 20260219-1255 '*'
+cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro restore verbeek 20260219-1255 '*'
 ```
 
 ## Repair reprepro database
@@ -58,7 +58,7 @@ There have been errors!
 You can repair it with check, it will scan the whole paths and reindex the checksum (if missing).
 ```
 cd /var/lib/irgsh/repo/verbeek
-sudo GNUPG_HOME=/var/lib/irgsh/gnupg reprepro -Vb . check
+sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro -Vb . check
 ```
 
 ### Solution #2: Rebuild the DB
@@ -81,7 +81,7 @@ sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro -v -v -v -b . -A amd64 --noskipold 
 
 ```
 cd /var/lib/irgsh/repo/verbeek
-sudo GNUPG_HOME=/var/lib/irgsh/gnupg reprepro remove verbeek package_name version_but_optional
+sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro remove verbeek package_name version_but_optional
 ```
 
 Then reindex.
@@ -89,7 +89,7 @@ Then reindex.
 ## Reindex
 
 ```
-cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPG_HOME=/var/lib/irgsh/gnupg reprepro -v -v -v export
+cd /var/lib/irgsh/repo/verbeek/ && sudo GNUPGHOME=/var/lib/irgsh/gnupg reprepro -v -v -v export
 ```
 
 ## Check specific package via chroot
