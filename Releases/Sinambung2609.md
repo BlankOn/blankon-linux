@@ -17,7 +17,7 @@ After you install BlankOn, your system gets updates from Arsip, the BlankOn pack
 
 Download the ISO file from Jahitan, the BlankOn image server:
 
-https://jahitan.blankonlinux.id/releases/current/
+https://jahitan.blankonlinux.id/releases/praya/current/
 
 This directory always has the newest image. When a newer image is published, its file names have a newer date than `26.09`.
 
