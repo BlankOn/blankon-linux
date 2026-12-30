@@ -60,7 +60,7 @@ sudo systemctl daemon-reload
 
 Jalankan:
 
-```bash
+```bash   
 sudo bash /home/mandex/fix-sleep-blankon.sh
 ```
 
