@@ -134,6 +134,9 @@ Mention all QA team,
 ## Artwork & Design
 - Puja Raditya <pujaradity4@gmail.com> (Radit)
   - Telegram: Radit14
+  - Kunci Publik GPG: `5FFA7937177B6FC9C9016D386F420779B1D1D8F`
+  - Kunci Publik SSH: `ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGCnq+SET2kbli42I2v1PT+Z71oLSswVzbw+vHsahHtD pujaradity4@gmail.com`
+  - Kota : Denpasar 
 
 
 Mention them all in Telegram,
